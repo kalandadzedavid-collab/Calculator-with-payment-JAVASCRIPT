@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -291,4 +292,126 @@ form .result:hover {
   font-weight: 500;
   line-height: 20px;
   letter-spacing: 0;
+}
+
+.inputdivs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+.inputdivs label {
+  color: var(--color-neutral-500, #737373);
+  /* text-sm/medium */
+  font-family: "Inter", sans-serif;
+  font-size: var(--font-size-sm, 14px);
+  font-style: normal;
+  font-weight: var(--font-weight-medium, 500);
+  line-height: var(--font-line-height-5, 20px); /* 142.857% */
+  letter-spacing: var(--font-letter-spacing-normal, 0);
+}
+.inputdivs input {
+  display: flex;
+  height: 40px;
+  padding: var(--spacing-2-5, 10px) var(--spacing-4, 16px);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-1, 4px);
+  align-self: stretch;
+  border-radius: var(--radius-lg, 8px);
+  border: 1px solid var(--color-neutral-200, #e5e5e5);
+  background: #fff;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.07);
+  font-family: "Inter", sans-serif;
+}
+
+.allinputs {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.cardcode {
+  display: flex;
+  position: relative;
+}
+.cardcode input {
+  width: 50%;
+  border-radius: 0;
+  margin-top: -8px;
+}
+.cardcode .expmonth {
+  border-bottom-left-radius: 8px;
+}
+.cardcode .cvc {
+  border-bottom-right-radius: 8px;
+}
+
+#card {
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.cardssvgs {
+  position: absolute;
+  top: 250px;
+  right: 100px;
+}
+
+.cvcimg {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-12px);
+  right: 20px;
+}
+
+.submitpay {
+  display: flex;
+  height: 44px;
+  padding: var(--spacing-2, 8px) var(--spacing-4, 16px);
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  align-self: stretch;
+  border-radius: var(--radius-lg, 8px);
+  background: #182146;
+  color: #fff;
+  margin-top: 16px;
+}
+.submitpay:hover {
+  cursor: pointer;
+}
+
+.policy {
+  color: var(--color-neutral-600, #525252);
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: var(--font-size-xs, 12px);
+  font-style: normal;
+  font-weight: var(--font-weight-normal, 400);
+  line-height: var(--font-line-height-5, 20px); /* 166.667% */
+  letter-spacing: var(--font-letter-spacing-normal, 0);
+  width: 314px;
+  margin-top: 8px;
+}
+
+.error {
+  border: 1px solid red !important;
+}
+
+.sucess .sucesscontent {
+  padding: 50px;
+  background-color: white;
+}
+.sucess .sucesscontent h2 {
+  color: black;
+  /* text-base/medium */
+  font-family: var(--font-family-sans, "Inter Variable");
+  font-size: 20px;
+  font-style: normal;
+  font-weight: var(--font-weight-medium, 500);
+  line-height: var(--font-line-height-6, 24px); /* 150% */
+  letter-spacing: var(--font-letter-spacing-normal, 0);
 }/*# sourceMappingURL=style.css.map */
