@@ -7,7 +7,7 @@
 }
 
 .bodybckg {
-  background-color: #e6e6e6;
+  background-color: #ffb6c1;
 }
 
 .displaywhite {
@@ -27,7 +27,7 @@
 }
 
 .btnlightcol {
-  background: #378187 !important;
+  background: #cf9fff !important;
 }
 
 svg:hover {
@@ -265,6 +265,12 @@ form .result:hover {
   width: 541px;
   position: relative;
 }
+@media (max-width: 600px) {
+  .modal .payment {
+    width: 375px;
+    padding: 50px 50px;
+  }
+}
 
 .closebtndiv {
   width: 100%;
@@ -358,6 +364,11 @@ form .result:hover {
   top: 250px;
   right: 100px;
 }
+@media (max-width: 600px) {
+  .cardssvgs {
+    display: none;
+  }
+}
 
 .cvcimg {
   position: absolute;
@@ -414,4 +425,13 @@ form .result:hover {
   font-weight: var(--font-weight-medium, 500);
   line-height: var(--font-line-height-6, 24px); /* 150% */
   letter-spacing: var(--font-letter-spacing-normal, 0);
+}
+@media (max-width: 600px) {
+  .sucess .sucesscontent {
+    padding: 20px;
+    text-align: center;
+  }
+  .sucess .sucesscontent h2 {
+    font-size: 17px;
+  }
 }/*# sourceMappingURL=style.css.map */
